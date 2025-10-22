@@ -18,9 +18,9 @@ It allows patients to monitor vital signs, BMI, medications, nutrition, and ques
 - **Collaboration:** Github, Discord
 
 ## Project Plan Summary
-- Sprint 1-2:** Team Fomration, Brainstroming, feature planning and mockup creation
-- Sprint 3-4:** Frontend + Backend integration, and FHIR data exchange
-- Sprint 5-6:** Testing, debugging and final presentation
+- **Sprint 1-2:** Team Fomration, Brainstroming, feature planning and mockup creation
+- **Sprint 3-4:** Frontend + Backend integration, and FHIR data exchange
+- **Sprint 5-6:** Testing, debugging and final presentation
 
 ## Needs & Risks
 ### Need 
