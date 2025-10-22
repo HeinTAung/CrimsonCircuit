@@ -34,5 +34,5 @@ It allows patients to monitor vital signs, BMI, medications, nutrition, and ques
 
 
 ## Team Member
--- **Hein Thantaung** - Frontend
--- **Nahid Hossain** - Backend
+- **Hein Thantaung** : Frontend
+- **Nahid Hossain** : Backend
