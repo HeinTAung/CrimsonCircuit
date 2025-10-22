@@ -23,11 +23,11 @@ It allows patients to monitor vital signs, BMI, medications, nutrition, and ques
 - Sprint 5-6:** Testing, debugging and final presentation
 
 ## Needs & Risks
-## Need 
+### Need 
 - Access to HAPI FHIR test server 
 - Consistent data mapping
 - Integration testing
-## Risk
+### Risk
 - Server downtime or schema mismatch 
 - Missing or inconsistent fields 
 - Time constraints before demo 
