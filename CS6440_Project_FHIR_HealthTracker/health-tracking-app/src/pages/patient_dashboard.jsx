@@ -3,9 +3,12 @@ import '../styles/patient_dashboard.css';
 
 function PatientDashboard() {
   
-  // Will fetch patient data from FHIR server later
-  // Will add navigation between sections
-  // Will add real-time data updates
+ /* 
+  TODO: Fetch patient data from FHIR server
+  TODO: Add navigation between sections
+  TODO: Add real-time data updates
+  TODO: Add any interaction if required
+*/
 
   return (
     <div>
