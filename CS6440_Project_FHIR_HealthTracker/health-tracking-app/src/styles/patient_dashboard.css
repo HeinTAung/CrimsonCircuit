@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f5f5;
+    background-image: url('../assets/h.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.header {
+    background-color: white;
+    padding: 15px 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    border-color: #000000;
+}
+
+.header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.user-info {
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #000000;
+}
+
+
+.container {
+    display: flex;
+    height: calc(100vh - 64px);
+}
+
+.sidebar {
+    border-color: #000000;
+    background-color: white;
+    padding: 10px;
+  
+}
+
+.sidebar-item {
+    padding: 12px 20px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: black;
+    text-align: left;
+   
+}
+
+.sidebar-item:hover {
+    background-color: #d1d5db;
+    font-weight: 500;
+}
+
+
+.main-content {
+    padding: 30px;
+    background-color: #e5e7eb;
+}
+
+.page-title { 
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+.page-subtitle {
+    color: black;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.patient-card {
+    background: linear-gradient(135deg, #a7f3d0 0%, #6ee7b7 100%);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+    
+
+.patient-name {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: black;
+}
+
+.patient-details {
+    font-size: 14px;
+    line-height: 1.6;
+    color: black;
+}
+
+.vitals-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+.vital-card {
+    background: linear-gradient(135deg, #a7f3d0 0%, #6ee7b7 100%);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    
+}
+
+.vital-label {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.vital-value {
+    font-size: 20px;
+    font-weight: 500;
+    color: #000000;
+}
+.bottom-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.section-card {
+    background: linear-gradient(135deg, #a7f3d0 0%, #6ee7b7 100%);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    color: #000000;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    
+}
+
+.observation-item {
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.observation-left {
+    display: flex;
+    gap: 15px;
+}
+
+.observation-date {
+    font-weight: 500;
+    }
+
+.observation-value {
+    font-weight: 500;
+}
+
+.medication-item {
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+.medication-name {
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.medication-dosage {
+    font-size: 13px;
+    color: #1f2937;
+    text-align: left;
+}
+
+.medication-status {
+    background-color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #059669;
+}
+
