@@ -2,7 +2,6 @@ import React from 'react';
 import '../styles/sign_in.css';
 
 function SignIn() {
-    
     /* 
     TODO: Add authentication logic
     TODO: Add navigation to dashboard
