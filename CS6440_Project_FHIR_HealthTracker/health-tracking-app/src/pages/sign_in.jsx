@@ -2,11 +2,14 @@ import React from 'react';
 import '../styles/sign_in.css';
 
 function SignIn() {
-
-    // Will add authentication later
-    // Will add navigation to dashboard later
-    // Will add form validation later
-    // Will add FHIR integration later
+    
+    /* 
+    TODO: Add authentication logic
+    TODO: Add navigation to dashboard
+    TODO: Add form validation
+    TODO: Add FHIR integration
+    */
+    
   return (
     <div>
       <div className="header">
