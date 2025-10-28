@@ -30,8 +30,8 @@ TODO: Add FHIR integration
             </div>
             
             <div className="form-group">
-              <label className="form-label" htmlFor="email"> Email </label>
-              <input type="email" id="email" name="email" className="form-input" placeholder="Example : demo@health.org"/>
+                <label className="form-label" htmlFor="email"> Email </label>
+                <input type="email" id="email" name="email" className="form-input" placeholder="Example : demo@health.org"/>
             </div>
             
             <div className="form-group">
